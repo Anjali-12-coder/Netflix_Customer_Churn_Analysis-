@@ -1,0 +1,4 @@
+subscription_type,total_customers,churned_customers,churn_rate,retained_customers
+Basic,1661,1027,61.830222757375076,634
+Standard,1646,748,45.443499392466585,898
+Premium,1693,740,43.709391612522154,953

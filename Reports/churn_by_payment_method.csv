@@ -1,0 +1,6 @@
+payment_method,total_customers,churned_customers,churn_rate,retained_customers
+Crypto,995,594,59.698492462311556,401
+Gift Card,976,564,57.786885245901644,412
+PayPal,1026,483,47.07602339181287,543
+Debit Card,1030,450,43.689320388349515,580
+Credit Card,973,424,43.57656731757451,549

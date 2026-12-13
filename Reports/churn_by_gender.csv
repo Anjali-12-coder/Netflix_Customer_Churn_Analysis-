@@ -1,0 +1,4 @@
+gender,total_customers,churned_customers,churn_rate,retained_customers
+Female,1711,874,51.0812390414962,837
+Male,1654,827,50.0,827
+Other,1635,814,49.78593272171254,821

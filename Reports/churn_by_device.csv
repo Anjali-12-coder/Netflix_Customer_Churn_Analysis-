@@ -1,0 +1,6 @@
+device,total_customers,churned_customers,churn_rate,retained_customers
+Laptop,1006,521,51.789264413518886,485
+Mobile,1004,507,50.49800796812749,497
+Tablet,1048,524,50.0,524
+TV,993,496,49.9496475327291,497
+Desktop,949,467,49.209694415173864,482
